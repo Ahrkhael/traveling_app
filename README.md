@@ -1,7 +1,7 @@
 Web turística originariamente creada en NextJS 14 y finalizada en NextJS 15 que implementa:
 
 - Diseño responsive, estableciendo diferentes breakpoints y ajustando el CSS en todo momento
-- Optimización del componente <Image /> de NextJS haciendo uso de lqip-modern para optimizar el tiempo de carga de las imágenes y reducir el LCP (Largest Contentful Paint)
+- Optimización del componente Image de NextJS haciendo uso de lqip-modern para optimizar el tiempo de carga de las imágenes y reducir el LCP (Largest Contentful Paint)
 - Librería de traducciones next-intl para manejar los diferentes idiomas de la web (castellano, inglés o cualquier idioma adicional que se quisiera añadir en un futuro) de manera sencilla y eficiente
 - Uso de Leaflet para mostrar la ubicación de los monumentos en el mapa y mejorar así la experiencia de usuario.
 - Creación y separación de componentes para mantener así un código limpio y modularizado.
