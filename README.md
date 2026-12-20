@@ -7,7 +7,7 @@ Web turística originariamente creada en NextJS 14 y finalizada en NextJS 15 que
 - Creación y separación de componentes para mantener así un código limpio y modularizado.
 - Creación y utilización de diferentes Hooks para conseguir un comportamiento óptimo y deseable de los distintos componentes
 - Creación de middleware para redirigir al usuario en función de su idioma por defecto y limitar el acceso en caso de detectar muchas peticiones al mismo tiempo.
-- Páginas not-found que mantienen el "look & feel" de la página, manteniendo el <Navbar /> y el <Footer /> con su idioma correspondiente
+- Páginas not-found que mantienen el "look & feel" de la página, manteniendo el Navbar y el Footer con su idioma correspondiente
 - Búsqueda de optimizar la web para obtener una buena puntuación de la herramienta de Google: Lighthouse. Llegando a obtener puntuaciones de 95+ sobre 100 en todos y cada uno de los aspectos que mide dicha herramienta
 
 Si se quiere ver una demo, se puede acceder al siguiente enlace:
